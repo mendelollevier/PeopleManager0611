@@ -1,0 +1,22 @@
+﻿@model IList<Function>
+@{
+    ViewData["Title"] = "Functions Management";
+}
+
+<h1>Functions Management</h1>
+
+<a asp-action="Create" class="btn btn-primary">New Function</a>
+
+<table class="table table-striped">
+    <thead>
+    <tr>
+        <th>Name</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var function in Model)
+    {
+        <partial name="FunctionRowPartial" model="function"/>
+    }
+    </tbody>
+</table>
